@@ -1,0 +1,458 @@
+/* 方案文档主题 - 符合投标文件格式要求 */
+
+/* 根元素和基础设置 */
+:root {
+    --font-family-main: "SimSun", "宋体", serif;
+    --font-size-title: 16pt;     /* 三号字 */
+    --font-size-body: 14pt;      /* 四号字 */
+    --font-size-page-num: 9pt;   /* 小五字 */
+    --line-height: 22pt;         /* 固定行距22磅 */
+    --margin-top: 2.5cm;
+    --margin-sides: 2cm;
+    --color-text: #000000;
+    --color-bg: #ffffff;
+}
+
+/* 页面基础样式 */
+html {
+    font-size: 14pt;
+}
+
+body {
+    font-family: var(--font-family-main);
+    font-size: var(--font-size-body);
+    line-height: var(--line-height);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    margin: 0;
+    padding: var(--margin-top) var(--margin-sides) var(--margin-sides) var(--margin-sides);
+    text-align: justify;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+#write {
+    max-width: none;
+    margin: 0 auto;
+    padding: 0;
+    background: var(--color-bg);
+}
+
+/* 标题样式 */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-family-main);
+    font-size: var(--font-size-title);
+    font-weight: bold;
+    line-height: var(--line-height);
+    margin-top: var(--line-height);
+    margin-bottom: calc(var(--line-height) / 2);
+    color: var(--color-text);
+    text-align: left;
+}
+
+h1 {
+    font-size: var(--font-size-title);
+    text-align: center;
+    page-break-before: always;
+}
+
+h2 {
+    font-size: var(--font-size-title);
+}
+
+h3, h4, h5, h6 {
+    font-size: var(--font-size-body);
+    font-weight: bold;
+}
+
+/* 段落样式 */
+p {
+    font-family: var(--font-family-main);
+    font-size: var(--font-size-body);
+    line-height: var(--line-height);
+    margin: 0;
+    margin-bottom: var(--line-height);
+    text-align: justify;
+    text-indent: 2em; /* 首行缩进2字符 */
+}
+
+/* 列表样式 */
+ul, ol {
+    font-family: var(--font-family-main);
+    font-size: var(--font-size-body);
+    line-height: var(--line-height);
+    margin-bottom: var(--line-height);
+    padding-left: 2em;
+}
+
+li {
+    margin-bottom: calc(var(--line-height) / 2);
+}
+
+/* 目录样式 */
+.md-toc {
+    font-family: var(--font-family-main);
+    font-size: var(--font-size-body);
+    line-height: var(--line-height);
+    margin-bottom: calc(var(--line-height) * 2);
+    border: 1px solid #ccc;
+    padding: 1em;
+    page-break-after: always;
+}
+
+.md-toc-content {
+    margin: 0;
+    padding: 0;
+}
+
+.md-toc-item {
+    line-height: var(--line-height);
+    margin: 0;
+    padding: 0;
+}
+
+.md-toc h1 {
+    font-size: var(--font-size-title);
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: var(--line-height);
+}
+
+/* 表格样式 */
+table {
+    font-family: var(--font-family-main);
+    font-size: var(--font-size-body);
+    line-height: var(--line-height);
+    border-collapse: collapse;
+    width: 100%;
+    margin: var(--line-height) 0;
+    border: 1px solid #000;
+}
+
+th, td {
+    border: 1px solid #000;
+    padding: 8px 12px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background-color: #f5f5f5;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* 图片样式 */
+img {
+    max-width: 100%;
+    height: auto;
+    margin: var(--line-height) 0;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 代码样式 */
+code {
+    font-family: "Courier New", monospace;
+    font-size: calc(var(--font-size-body) * 0.9);
+    background-color: #f5f5f5;
+    padding: 2px 4px;
+    border-radius: 3px;
+}
+
+pre {
+    font-family: "Courier New", monospace;
+    font-size: calc(var(--font-size-body) * 0.9);
+    line-height: 1.4;
+    background-color: #f5f5f5;
+    padding: 1em;
+    border-radius: 5px;
+    margin: var(--line-height) 0;
+    overflow-x: auto;
+}
+
+/* 引用样式 */
+blockquote {
+    font-family: var(--font-family-main);
+    font-size: var(--font-size-body);
+    line-height: var(--line-height);
+    margin: var(--line-height) 0;
+    padding: 0 0 0 2em;
+    border-left: 4px solid #ccc;
+    color: #666;
+}
+
+/* 分隔线 */
+hr {
+    border: none;
+    border-top: 1px solid #000;
+    margin: calc(var(--line-height) * 2) 0;
+}
+
+/* 强调样式 */
+strong, b {
+    font-weight: bold;
+}
+
+em, i {
+    font-style: italic;
+}
+
+/* 链接样式 */
+a {
+    color: #000;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #333;
+}
+
+/* 打印样式 */
+@media print {
+    @page {
+        size: A4;
+        margin-top: 2.5cm;
+        margin-bottom: 2cm;
+        margin-left: 2cm;
+        margin-right: 2cm;
+        
+        /* 页脚设置 - 页码居中 */
+        @bottom-center {
+            content: counter(page);
+            font-family: var(--font-family-main);
+            font-size: var(--font-size-page-num);
+            color: var(--color-text);
+        }
+        
+        /* 清除页眉 */
+        @top-left { content: ""; }
+        @top-center { content: ""; }
+        @top-right { content: ""; }
+    }
+    
+    body {
+        margin: 0;
+        padding: 0;
+        -webkit-print-color-adjust: exact;
+        color-adjust: exact;
+    }
+    
+    /* 确保标题不在页面底部孤立 */
+    h1, h2, h3, h4, h5, h6 {
+        page-break-after: avoid;
+        page-break-inside: avoid;
+    }
+    
+    /* 避免表格和图片跨页断裂 */
+    table, img {
+        page-break-inside: avoid;
+    }
+    
+    /* 段落处理 */
+    p {
+        orphans: 3;
+        widows: 3;
+    }
+    
+    /* 目录页面分割 */
+    .md-toc {
+        page-break-after: always;
+    }
+}
+
+/* 编辑器特定样式 */
+.typora-export * {
+    -webkit-print-color-adjust: exact;
+    color-adjust: exact;
+}
+
+/* Typora 特定元素隐藏 */
+.md-focus .md-expand-mark,
+.md-focus .md-expand-mark:before {
+    display: none;
+}
+
+/* 确保导出时的字体 */
+.typora-export {
+    font-family: var(--font-family-main);
+}
+
+/* 脚注样式 */
+.footnotes {
+    font-size: calc(var(--font-size-body) * 0.9);
+    line-height: calc(var(--line-height) * 0.9);
+    margin-top: calc(var(--line-height) * 2);
+    border-top: 1px solid #ccc;
+    padding-top: var(--line-height);
+}
+
+/* 文档标题页样式 */
+.title-page {
+    text-align: center;
+    page-break-after: always;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.title-page h1 {
+    font-size: calc(var(--font-size-title) * 1.5);
+    margin-bottom: calc(var(--line-height) * 3);
+}
+
+/* 页码样式调整 */
+@media print {
+    .page-number {
+        position: fixed;
+        bottom: 1cm;
+        left: 50%;
+        transform: translateX(-50%);
+        font-family: var(--font-family-main);
+        font-size: var(--font-size-page-num);
+        color: var(--color-text);
+    }
+}
+
+/* 章节分页 */
+.new-chapter {
+    page-break-before: always;
+}
+
+/* 数字编号标题样式优化 */
+h1 {
+    font-size: var(--font-size-title);
+    text-align: center;
+    page-break-before: always;
+    counter-reset: h2-counter h3-counter;
+}
+
+h2 {
+    font-size: var(--font-size-title);
+    counter-reset: h3-counter;
+    margin-top: calc(var(--line-height) * 1.5);
+}
+
+h3 {
+    font-size: var(--font-size-body);
+    font-weight: bold;
+    margin-top: var(--line-height);
+}
+
+/* Mermaid图表样式 */
+.mermaid {
+    text-align: center;
+    margin: var(--line-height) 0;
+    background-color: transparent;
+    font-family: var(--font-family-main);
+    font-size: calc(var(--font-size-body) * 0.9);
+}
+
+/* 图表标题样式 */
+.figure-caption {
+    text-align: center;
+    font-family: var(--font-family-main);
+    font-size: var(--font-size-body);
+    font-weight: bold;
+    margin-top: calc(var(--line-height) / 2);
+    margin-bottom: var(--line-height);
+}
+
+/* 代码块样式优化（用于mermaid等） */
+pre code {
+    background: transparent;
+    padding: 0;
+}
+
+pre.mermaid {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 1em;
+    margin: var(--line-height) 0;
+}
+
+/* 图表编号样式 */
+.figure-list {
+    font-family: var(--font-family-main);
+    font-size: var(--font-size-body);
+    line-height: var(--line-height);
+    margin: calc(var(--line-height) * 2) 0;
+    padding: 1em;
+    border-top: 2px solid #000;
+}
+
+.figure-list h3 {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: var(--line-height);
+}
+
+.figure-item {
+    margin-bottom: calc(var(--line-height) / 2);
+    text-indent: 0;
+}
+
+/* 分隔线优化 */
+hr {
+    border: none;
+    border-top: 2px solid #000;
+    margin: calc(var(--line-height) * 2) 0;
+    page-break-after: avoid;
+}
+
+/* 项目符号列表样式优化 */
+ul li {
+    text-indent: 0;
+    list-style-type: disc;
+}
+
+ol li {
+    text-indent: 0;
+}
+
+/* 嵌套列表样式 */
+ul ul li {
+    list-style-type: circle;
+}
+
+ul ul ul li {
+    list-style-type: square;
+}
+
+/* 特殊格式：技术方案目录 */
+.tech-toc {
+    font-family: var(--font-family-main);
+    font-size: var(--font-size-body);
+    line-height: var(--line-height);
+    margin-bottom: calc(var(--line-height) * 2);
+    padding: 1em;
+    border: 1px solid #000;
+    page-break-after: always;
+}
+
+.tech-toc h2 {
+    text-align: center;
+    font-size: var(--font-size-title);
+    font-weight: bold;
+    margin-bottom: var(--line-height);
+}
+
+.tech-toc-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: calc(var(--line-height) / 2);
+    border-bottom: 1px dotted #ccc;
+}
+
+.tech-toc-title {
+    flex: 1;
+}
+
+.tech-toc-page {
+    margin-left: 1em;
+    font-weight: bold;
+}

@@ -1,0 +1,17 @@
+{
+        "theme": "default",
+        "themeVariables": {
+            "fontSize": "18px",
+            "fontFamily": "SimSun, serif"
+        },
+        "flowchart": {
+            "curve": "basis",
+            "nodeSpacing": 50,
+            "rankSpacing": 80
+        },
+        "gantt": {
+            "fontSize": 16,
+            "gridLineStartPadding": 350,
+            "bottomPadding": 50
+        }
+    }

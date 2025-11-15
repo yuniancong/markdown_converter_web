@@ -1,0 +1,2 @@
+cd ~/Desktop/markdown_converter
+./ultimate_converter.sh
